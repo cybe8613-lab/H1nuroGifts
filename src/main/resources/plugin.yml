@@ -1,0 +1,14 @@
+name: H1nuroGifts
+version: '${project.version}'
+main: ru.h1nurogifts.H1nuroGifts
+api-version: '1.21.11'
+description: Поиск подарков на спавне
+commands:
+  gifthunt:
+    description: Управление подарками
+    usage: /gifthunt <add|place|remove|list|reset|reload>
+    aliases: [gifts, h1gifts]
+permissions:
+  gifthunt.admin:
+    description: Управление подарками
+    default: op
